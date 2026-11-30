@@ -47,6 +47,12 @@ The sample brand is “Beispiel-App” – replace the name, colors and footer i
 - **Renderers for PHP 8.1+ and Node.js/TypeScript** with types for every template, plus examples for Laravel, Symfony, PHPMailer, Nodemailer, Resend and Next.js
 - Preview gallery, test sending and automated tests
 
+## Support
+
+These templates are free. If they saved you time, you can buy me a coffee – voluntary, nothing in return:
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/ademkacar)
+
 ## License
 
 MIT – see `LICENSE`. Applies to the files in this repository only.
@@ -60,3 +66,5 @@ MIT – see `LICENSE`. Applies to the files in this repository only.
 Alle 26 Mails, die Sie-Fassung, eine `theme.json` für Farben und Logo sowie Renderer für PHP und TypeScript gibt es im **[Postfach Kit](https://buy.polar.sh/polar_cl_XlOQhNv4z3TCmfe1TuZFD42YaQo8lN6Ht9sDw0XRyO8)**.
 
 **[▶ Live-Vorschau aller 26 Mails](https://www.ademkacar.com/projekt/postfach-kit/)**
+
+Die Vorlagen sind kostenlos. Wenn sie dir Zeit gespart haben, freue ich mich über einen Kaffee auf [Ko-fi](https://ko-fi.com/ademkacar) – freiwillig, ohne Gegenleistung.
